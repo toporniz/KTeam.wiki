@@ -6,7 +6,7 @@ We have selected the [Titanic: Machine Learning from Disaster](https://www.kaggl
 
 # Steps #
 
-Using R:
+## Using R ##
 
 | Title | Capabilities | Hours |
 --- | --- | ---
