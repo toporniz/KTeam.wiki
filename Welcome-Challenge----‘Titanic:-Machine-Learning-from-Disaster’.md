@@ -10,7 +10,7 @@ We have selected the [Titanic: Machine Learning from Disaster](https://www.kaggl
 
 | Title | Capabilities | Hours |
 --- | --- | ---
-| [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r) | R - Basics, R - Vectors, R- Matrices, R - Factors, R - Data frames | 4 |
+| [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r) | R - Basics, R - Vectors, R- Matrices, R - Factors, R - Data frames, R - Lists | 4 |
 | [Intermediate R](https://www.datacamp.com/courses/intermediate-r) | | 6|
 | [Kaggle R Tutorial on Machine Learning](https://www.datacamp.com/community/open-courses/kaggle-tutorial-on-machine-learing-the-sinking-of-the-titanic#gs.60ZOHu0) | | 1 |
 | [Exploring the survival on the Titanic](https://www.kaggle.com/mrisdal/titanic/exploring-survival-on-the-titanic) | | |
